@@ -1,0 +1,6 @@
+mlflow.db
+mlflow
+mlflow.db
+mlflow-artifacts/
+lightning_logs/
+data/
