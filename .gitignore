@@ -1,6 +1,7 @@
 mlflow.db
 mlflow
-mlflow.db
 mlflow-artifacts/
 lightning_logs/
 data/
+Assignment2_CSCI5525_F26*
+mlruns/
