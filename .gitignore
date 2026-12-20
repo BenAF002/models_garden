@@ -1,3 +1,5 @@
+__pycache__/
+
 mlflow.db
 mlflow
 mlflow-artifacts/
@@ -5,3 +7,6 @@ lightning_logs/
 data/
 Assignment2_CSCI5525_F26*
 mlruns/
+Assignment*
+*assignment*
+Lecture*
